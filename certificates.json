@@ -3,8 +3,16 @@
     "id": 1,
     "location": "IIT Madras",
     "title": "Full Stack Web Development",
-    "issuer": "Meta / Coursera",
+    "issuer": "IIT Madras",
     "date": "AUG 2024",
     "img": "assets/Certificates/IITM.png"
-  }
+  },
+   {
+    "id": 2,
+    "location": "Jain University",
+    "title": "PromtWars hackathon",
+    "issuer": "H2S",
+    "date": "Nov 2026",
+    "img": "assets/Certificates/PromtWars.jpg"
+   }
 ]
